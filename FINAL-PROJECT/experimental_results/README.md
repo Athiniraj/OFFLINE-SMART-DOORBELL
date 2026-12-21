@@ -1,0 +1,3 @@
+# Experimental results
+
+Performance files are original reported measurements (including the laptop summary). Pi hardware information has a NUL character removed. Threshold CSVs are transcribed from the two original terminal sweeps; accuracy percentages retain the original rounding. Each run scored 23 photos and skipped one with no detected face. Run 1 had known faces only; run 2 had 11 known and 12 unknown photos. The offline file is a redacted summary, not a raw transcript. Deployment notes are supplied by the team. Private images, embeddings, individual similarity records and identifiable logs are excluded from this public package. The original private records should be retained securely. Small sample results are not population-wide accuracy estimates.

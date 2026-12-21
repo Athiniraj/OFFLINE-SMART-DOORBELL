@@ -1,0 +1,8 @@
+Redacted summary of offline_check.txt, December 20, 2026.
+Network namespace check: loopback DOWN; ping: connect: Network is unreachable
+Camera: /dev/video0 (1280x720); headless; threshold 0.5
+Enrollment: 3 people, 5 samples each
+Processed 153 frames in 20 s (7.6 FPS), 2 doorbell events.
+Known event similarity: 0.678; unknown event similarity: 0.456.
+Both events recorded in CSV and snapshot files.
+Names, paths, timestamps and snapshot filenames omitted.

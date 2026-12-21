@@ -1,0 +1,21 @@
+== Model
+Raspberry Pi 4 Model B Rev 1.1
+== OS
+PRETTY_NAME="Debian GNU/Linux 13 (trixie)"
+VERSION_ID="13"
+VERSION="13 (trixie)"
+VERSION_CODENAME=trixie
+DEBIAN_VERSION_FULL=13.8
+== Kernel and architecture
+Linux 6.18.65+rpt-rpi-v8 aarch64
+== RAM
+               total        used        free      shared  buff/cache   available
+Mem:           3.7Gi       336Mi       2.8Gi        29Mi       674Mi       3.4Gi
+Swap:          2.0Gi          0B       2.0Gi
+MemTotal:        3886776 kB
+== Python and OpenCV
+Python 3.13.5
+OpenCV 4.12.0
+== Temperature and throttling
+temp=37.9'C
+throttled=0x0
